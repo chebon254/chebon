@@ -1416,18 +1416,19 @@
                     <!-- Websites -->
                     <article class="work-card reveal" data-cat="development">
                         <div class="work-media">
-                            <img src="css/img/amani-care-ndis-provider-website-melbourne.png" alt="Amani Care NDIS disability services website homepage" loading="lazy">
-                            <a class="work-view" href="https://amanicare.com.au/" target="_blank" rel="noopener"><span><i class="fa-solid fa-eye"></i> View Live</span></a>
+                            <img src="css/img/anticipatory.jpg" alt="Anticipatory SaaS website" loading="lazy">
+                            <a class="work-view" href="https://anticipatory.com" target="_blank" rel="noopener"><span><i class="fa-solid fa-eye"></i> View Live</span></a>
                         </div>
                         <div class="work-meta">
                             <div class="work-top">
-                                <h3>Amani <span>Care</span></h3>
-                                <a class="work-arrow" href="https://amanicare.com.au/" target="_blank" rel="noopener" aria-label="Open Amani Care"><i class="fa-solid fa-arrow-right"></i></a>
+                                <h3>Anticipatory <span>SaaS</span></h3>
+                                <a class="work-arrow" href="https://anticipatory.com" target="_blank" rel="noopener" aria-label="Open Anticipatory"><i class="fa-solid fa-arrow-right"></i></a>
                             </div>
-                            <p class="work-desc">A website for a Melbourne NDIS disability services provider — nursing, personal care and supported accommodation — plus a custom NDIS management system built for the provider.</p>
+                            <p class="work-desc">A production SaaS platform where I work as a full stack engineer —
+                                building features end to end across a Django backend and Vue.js frontend.</p>
                             <ul class="work-stack">
-                                <li><i class="fa-brands fa-wordpress"></i> WordPress</li>
-                                <li><i class="fa-solid fa-hand-holding-heart"></i> NDIS Management System</li>
+                                <li><i class="fa-brands fa-python"></i> Python / Django</li>
+                                <li><i class="fa-brands fa-vuejs"></i> Vue.js</li>
                             </ul>
                         </div>
                     </article>
@@ -1446,6 +1447,24 @@
                             <ul class="work-stack">
                                 <li><i class="fa-brands fa-node-js"></i> Next.js / Node.js</li>
                                 <li><i class="fa-solid fa-database"></i> PostgreSQL / S3</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="work-card reveal" data-cat="development">
+                        <div class="work-media">
+                            <img src="css/img/amani-care-ndis-provider-website-melbourne.png" alt="Amani Care NDIS disability services website homepage" loading="lazy">
+                            <a class="work-view" href="https://amanicare.com.au/" target="_blank" rel="noopener"><span><i class="fa-solid fa-eye"></i> View Live</span></a>
+                        </div>
+                        <div class="work-meta">
+                            <div class="work-top">
+                                <h3>Amani <span>Care</span></h3>
+                                <a class="work-arrow" href="https://amanicare.com.au/" target="_blank" rel="noopener" aria-label="Open Amani Care"><i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                            <p class="work-desc">A website for a Melbourne NDIS disability services provider — nursing, personal care and supported accommodation — plus a custom NDIS management system built for the provider.</p>
+                            <ul class="work-stack">
+                                <li><i class="fa-brands fa-wordpress"></i> WordPress</li>
+                                <li><i class="fa-solid fa-hand-holding-heart"></i> NDIS Management System</li>
                             </ul>
                         </div>
                     </article>
@@ -1525,19 +1544,18 @@
 
                     <article class="work-card reveal" data-cat="development">
                         <div class="work-media">
-                            <img src="css/img/anticipatory.jpg" alt="Anticipatory SaaS website" loading="lazy">
-                            <a class="work-view" href="https://anticipatory.com" target="_blank" rel="noopener"><span><i class="fa-solid fa-eye"></i> View Live</span></a>
+                            <img src="css/img/vuka-vista-education-immigration-consultancy-eldoret.jpg" alt="Vuka Vista Global Pathways education, immigration and travel consultancy website" loading="lazy">
+                            <a class="work-view" href="https://vukavistaglobal.com" target="_blank" rel="noopener"><span><i class="fa-solid fa-eye"></i> View Live</span></a>
                         </div>
                         <div class="work-meta">
                             <div class="work-top">
-                                <h3>Anticipatory <span>SaaS</span></h3>
-                                <a class="work-arrow" href="https://anticipatory.com" target="_blank" rel="noopener" aria-label="Open Anticipatory"><i class="fa-solid fa-arrow-right"></i></a>
+                                <h3>Vuka <span>Vista</span></h3>
+                                <a class="work-arrow" href="https://vukavistaglobal.com" target="_blank" rel="noopener" aria-label="Open Vuka Vista Global Pathways"><i class="fa-solid fa-arrow-right"></i></a>
                             </div>
-                            <p class="work-desc">A production SaaS platform where I work as a full stack engineer —
-                                building features end to end across a Django backend and Vue.js frontend.</p>
+                            <p class="work-desc">A custom-built website for an education, immigration and travel consultancy in Eldoret, Kenya — no framework, with clean URLs and on-page SEO.</p>
                             <ul class="work-stack">
-                                <li><i class="fa-brands fa-python"></i> Python / Django</li>
-                                <li><i class="fa-brands fa-vuejs"></i> Vue.js</li>
+                                <li><i class="fa-brands fa-php"></i> PHP</li>
+                                <li><i class="fa-brands fa-html5"></i> HTML / CSS / JS</li>
                             </ul>
                         </div>
                     </article>
@@ -2511,8 +2529,8 @@
         }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
         document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-        // ===== works: tabs + paged reveal (2 cols x 2 rows visible, "Reveal More" shows the rest) =====
-        const PAGE = 4;
+        // ===== works: tabs + paged reveal (8 cards per page: 4 rows on desktop, 8 on mobile; "Reveal More" shows the rest) =====
+        const PAGE = 8;
         const cards = [...document.querySelectorAll('.work-card')];
         const revealBtn = document.getElementById('revealMore');
         let activeFilter = 'all';
